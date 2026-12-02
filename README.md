@@ -1,4 +1,4 @@
->>This is a contract I created for an unofficial Peacock server.
+>This is a contract I created for an unofficial Peacock server.
 https://thepeacockproject.org/
 
 契約の適応方法
