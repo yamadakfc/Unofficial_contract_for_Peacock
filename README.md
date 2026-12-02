@@ -1,4 +1,5 @@
-# This is an unofficial distribution of custom contracts that can be used within The Peacock Project. 
+# [JP]これはThe Peacock Project内で使用できるカスタムコントラクトの非公式配布物です
+# [EN]This is an unofficial distribution of custom contracts that can be used within The Peacock Project. 
 
 ### [JP] Peacockのダウンロードリンク
 ### [EN] Peacock download link
