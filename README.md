@@ -1,6 +1,7 @@
 My PEACOCK Contracts
 
-私の契約はこのmodを入れないと動きません
+![Uploading image.png…]()
+
 https://thepeacockproject.org/
 
 契約の適応方法
