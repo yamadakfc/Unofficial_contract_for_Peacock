@@ -1,6 +1,6 @@
 My PEACOCK Contracts
 
-![Uploading image.png…]()
+<img width="1375" height="1690" alt="peacock image1" src="https://github.com/user-attachments/assets/42ce0211-7bdc-40d2-b184-929fc0c97419" />
 
 https://thepeacockproject.org/
 
